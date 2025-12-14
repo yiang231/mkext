@@ -1,0 +1,12 @@
+{
+  "name": "bili-live-like-report",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "format": "prettier --write '**/src/**/*.{js,ts,vue,css,html,json}'"
+  }
+}
